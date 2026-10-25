@@ -21,3 +21,6 @@ int main()
 while (using namespace first) then we don't need to mention first::x like that
 or only x it will take the value from the local variable.
 */
+//:: scope resolution operator
+
+//NameSpace = Provides a solution for preventing name conflicts in large projects. Each entity needs a unique name. A namespace allows for idnetically named entities as long as the namespace are different.
